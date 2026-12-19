@@ -1,10 +1,19 @@
 # Emirhan Arslan
 
-Gömülü yazılım geliştiriyorum. Çalıştığım alanlar: çekirdek seviyesinde bellek koruması, gerçek zamanlı sistemler ve bunları test eden araçlar. C, Python ve Java ile yazıyorum, doğrulanabilir ve testi yazılmış kod tercih ediyorum.
+Gömülü yazılım geliştiriyorum: bellek koruması, gerçek zamanlı sistemler ve bunları test eden araçlar.
+
+## Odak alanlarım
+
+- Cortex-M33 MPU ile bellek izolasyonu
+- FreeRTOS üzerinde bölütlenmiş (ARINC 653 prensipli) gerçek zamanlı sistemler
+- C ile çekirdek ve sistem seviyesi kod
+- Python ile doğrulama araçları, pytest ile test
+- Uç durumlara ve bozuk girdiye karşı test yazmak
 
 ## Gömülü ve gerçek zamanlı sistemler
 
 [Arinc653-APEX-Pico](https://github.com/Mali03/Arinc653-APEX-Pico): Raspberry Pi Pico 2 (RP2350, Cortex-M33) üzerinde FreeRTOS ile çalışan, ARINC 653 prensipleriyle bölütlenmiş gerçek zamanlı sistem. Beş kişilik ekipte bellek izolasyonunu yazdım:
+
 - Partition'lara ayrılmış bellek için MPU yapılandırması (`kernel/mpu.c`, `mpu.h`) ve linker bölüm dosyaları
 - Sistem yapılandırmasını doğrulayan Python aracı ve testleri
 
@@ -14,7 +23,7 @@ Gömülü yazılım geliştiriyorum. Çalıştığım alanlar: çekirdek seviyes
 
 ## Diğer projeler
 
-- [obsApp](https://github.com/EmirhanArsla/obsApp): JavaFX ve MongoDB ile öğrenci bilgi sistemi, katmanlı yapı (controller, dao, manager, model)
+- [obsApp](https://github.com/EmirhanArsla/obsApp): JavaFX ve MongoDB ile ders ve not yönetimi uygulaması, katmanlı yapı (controller, dao, manager, model)
 - [proje](https://github.com/EmirhanArsla/proje): C ile kelime benzerliği programı
 - [Machine-Learning-Mushroom-Study](https://github.com/EmirhanArsla/Machine-Learning-Mushroom-Study): Mantar veri setinde altı sınıflandırma algoritmasının karşılaştırması
 
